@@ -1,0 +1,1976 @@
+/* General */
+*{ margin: 0;
+     padding: 0;
+      box-sizing: border-box; 
+    }
+body { background-color: #eee8dc;
+     font-family: Georgia, serif;
+      overflow-x: hidden; }
+/* Header */ .navbar 
+{ width: 100%;
+     height: 85px;
+      padding: 0 8%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+background-color: #eee8dc;
+position: relative;
+z-index: 10;
+}
+/* Logo */ .logo { 
+    text-decoration: none; color: #29251e;
+font-size: 30px;
+font-weight: bold;
+letter-spacing: 7px;
+}
+/* Navigation Icons */ .nav-icons
+ { display: flex;
+     align-items: center; 
+     gap: 28px; }
+.nav-icons a {
+     color: #29251e; 
+     font-size: 19px;
+      text-decoration: none;
+      transition: 0.3s; 
+    }
+.nav-icons a:hover {
+     color: #b99a58;
+      transform: translateY(-3px);
+     }
+/* Hero Section */ .hero {
+     width: 100%; 
+     min-height: 110vh;
+position: relative;
+padding-top: 5vh;
+overflow: visible;
+}
+/* Main Image */ .main-image { width: 86%; max-width: 86%;
+height: 80vh;
+margin: 0 auto;
+position: relative;
+overflow: hidden;
+border: 4px solid #b99a58;
+border-radius: 16px;
+box-shadow:
+    0 0 0 5px #eee8dc,
+    0 0 0 8px #b99a58,
+    0 18px 40px rgba(0, 0, 0, 0.30);
+opacity: 0;
+animation: imageAppear 1.2s ease forwards;
+}
+/* Main Image Picture */ .main-image img { width: 100%; height: 100%;
+object-fit: cover;
+filter: blur(1.5px);
+transform: scale(1.02);
+}
+/* Image Overlay */ .image-overlay { position: absolute;
+inset: 0;
+background: rgba(0, 0, 0, 0.28);
+}
+/* Image Animation */ @keyframes imageAppear {
+from {
+    opacity: 0;
+}
+to {
+    opacity: 1;
+}
+}
+/* Hero Text */ .hero-text { position: absolute;
+left: 8%;
+bottom: 12%;
+color: white;
+z-index: 2;
+opacity: 0;
+animation: textAppear 1.2s ease forwards;
+animation-delay: 1.3s;
+}
+.hero-text p { font-size: 13px;
+letter-spacing: 5px;
+margin-bottom: 18px;
+}
+.hero-text h1 { font-size: 45px;
+letter-spacing: 4px;
+margin-bottom: 10px;
+}
+.hero-text h2 { font-size: 29px;
+letter-spacing: 8px;
+font-weight: normal;
+margin-bottom: 28px;
+}
+/* Discover Button */ .discover { display: inline-block;
+text-decoration: none;
+padding: 14px 25px;
+background-color: #b99a58;
+color: white;
+font-size: 11px;
+letter-spacing: 2px;
+transition: 0.3s;
+}
+.discover:hover { background-color: #29251e;
+color: #d7c8a6;
+}
+/* Text Animation */ @keyframes textAppear {
+from {
+    opacity: 0;
+    transform: translateY(55px);
+}
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
+/* Small Image and Video */ .small-media { position: absolute;
+width: 32%;
+max-width: 340px;
+height: 270px;
+top: 53vh;
+right: 3%;
+z-index: 5;
+border: 4px solid #b99a58;
+border-radius: 15px;
+overflow: hidden;
+background-color: #eee8dc;
+box-shadow: 0 15px 35px rgba(0, 0, 0, 0.30);
+cursor: pointer;
+opacity: 0;
+animation: boxAppear 1s ease forwards;
+animation-delay: 2.7s;
+}
+/* Small Image */ .small-image { width: 100%; height: 100%;
+object-fit: cover;
+position: absolute;
+inset: 0;
+opacity: 1;
+transition: opacity 0.5s;
+}
+/* Video */ .watch-video { width: 100%; height: 100%;
+object-fit: cover;
+position: absolute;
+inset: 0;
+opacity: 0;
+transition: opacity 0.5s;
+}
+/* Small Box Animation */ @keyframes boxAppear {
+from {
+    opacity: 0;
+    transform: translate(60px, 30px) scale(0.8);
+}
+to {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+}
+}
+/* Collection */ .collection { text-align: center;
+padding: 100px 20px;
+color: #29251e;
+}
+.collection p { font-size: 12px;
+letter-spacing: 5px;
+color: #b99a58;
+margin-bottom: 18px;
+}
+.collection h2 { font-size: 32px;
+letter-spacing: 4px;
+margin-bottom: 20px;
+}
+.collection span { font-size: 15px;
+color: #777;
+}
+/* Profile */ .profile { text-align: center;
+padding: 70px 20px;
+background-color: #29251e;
+color: #d7c8a6;
+}
+.profile h2 { font-size: 25px;
+letter-spacing: 4px;
+margin-bottom: 15px;
+}
+.profile p { font-size: 14px;
+letter-spacing: 2px;
+}
+/* Menu Section */ .menu-section { text-align: center;
+padding: 65px 20px;
+
+background-color: #eee8dc;
+}
+.menu-section h2 { color: #29251e;
+letter-spacing: 4px;
+margin-bottom: 25px;
+}
+.menu-section a { display: inline-block;
+color: #29251e;
+text-decoration: none;
+margin: 10px 15px;font-size: 14px;
+transition: 0.3s;
+}
+.menu-section a:hover { color: #b99a58; }
+/* Footer */ footer { background-color: #29251e;
+color: #d7c8a6;
+text-align: center;
+padding: 22px;
+font-size: 11px;
+letter-spacing: 2px;
+}
+/* Mobile Screen */ @media (max-width: 768px) {
+.navbar {
+    height: 70px;
+    padding: 0 5%;
+}
+.logo {
+    font-size: 22px;
+    letter-spacing: 4px;
+}
+.nav-icons {
+    gap: 15px;
+}
+.nav-icons a {
+    font-size: 16px;
+}
+.hero {
+    min-height: 650px;
+    padding-top: 30px;
+}
+.main-image {
+    width: 92%;
+    max-width: 92%;
+    height: 400px;
+    border-radius: 13px;
+}
+.hero-text {
+    left: 6%;
+    bottom: 10%;
+}
+.hero-text p {
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+.hero-text h1 {
+    font-size: 27px;
+}
+.hero-text h2 {
+    font-size: 19px;
+    letter-spacing: 4px;
+}
+.discover {
+    padding: 12px 16px;
+    font-size: 9px;
+}
+.small-media {
+    width: 155px;
+    height: 165px;
+    max-width: none;
+    top: 420px;
+    right: 8%;
+    border-width: 3px;
+}
+.collection {
+    padding: 65px 15px;}
+.collection h2 {
+    font-size: 23px;}
+.collection span {
+    font-size: 13px;
+}
+.profile h2 {
+    font-size: 21px;}}
+.main-image img { width: 100%; height: 100%; object-fit: cover;
+filter: none;
+transform: scale(1.02);}/* =================================
+ROLEX INTRODUCTION SECTION
+================================= */
+
+.rolex-intro {
+width: 86%;
+min-height: 400px;
+
+margin: 110px auto 90px;
+
+padding: 45px 55px;
+
+display: flex;
+align-items: center;
+justify-content: space-between;
+
+gap: 50px;
+
+background-color: #e5dac8;
+
+border: 2px solid #b99a58;
+border-radius: 25px;
+
+box-shadow: 0 12px 30px rgba(41, 37, 30, 0.12);
+}
+
+/* LEFT TEXT */
+
+.intro-text {
+width: 48%;
+color: #29251e;
+}
+
+.intro-label {
+color: #b99a58;
+
+font-size: 12px;
+letter-spacing: 5px;
+
+margin-bottom: 22px;
+}
+
+.intro-text h2 {
+font-family: 'Cormorant Garamond', Georgia, serif;
+
+font-size: 39px;
+font-weight: normal;
+
+line-height: 1.4;
+letter-spacing: 2px;
+
+margin-bottom: 22px;
+}
+
+.intro-description {
+font-family: Georgia, serif;
+
+color: #655d50;
+
+font-size: 15px;
+line-height: 2;
+
+max-width: 450px;
+}
+
+.intro-signature {
+display: block;
+
+margin-top: 25px;
+
+color: #b99a58;
+
+font-size: 10px;
+letter-spacing: 3px;
+}
+
+/* RIGHT VIDEO */
+
+.intro-video {
+width: 48%;
+height: 300px;
+
+overflow: hidden;
+
+border: 4px solid #b99a58;
+border-radius: 18px;
+
+box-shadow: 0 10px 25px rgba(0, 0, 0, 0.20);
+}
+
+.intro-video video {
+width: 100%;
+height: 100%;
+
+object-fit: cover;
+
+display: block;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+.rolex-intro {
+    width: 92%;
+
+    margin: 80px auto 60px;
+
+    padding: 30px 22px;
+
+    flex-direction: column;
+
+    gap: 30px;
+}
+.intro-text {
+    width: 100%;
+}
+.intro-text h2 {
+    font-size: 30px;
+}
+.intro-description {
+    font-size: 14px;
+}
+.intro-video {
+    width: 100%;
+    height: 230px;
+}
+}
+/* =====================================
+ROLEX CURTAIN OPENING EFFECT
+===================================== */
+.rolex-curtain {
+position: fixed;
+inset: 0;
+z-index: 9999;
+display: none;
+overflow: hidden;
+background: #29251e;
+}
+.rolex-curtain.active {
+display: flex;
+}
+.curtain-panel {
+position: absolute;
+top: 0;
+width: 50%;
+height: 100%;
+background: linear-gradient(
+135deg,
+#29251e,
+#514532,
+#29251e
+);
+z-index: 2;
+transition: transform 1.5s cubic-bezier(.77, 0, .18, 1);
+}
+.curtain-left {
+left: 0;
+border-right: 1px solid #b99a58;
+}
+.curtain-right {
+right: 0;
+border-left: 1px solid #b99a58;
+}
+.rolex-curtain.open .curtain-left {
+transform: translateX(-100%);
+}
+.rolex-curtain.open .curtain-right {
+transform: translateX(100%);
+}
+/* CENTER CONTENT */
+.curtain-content {
+position: absolute;
+top: 50%;
+left: 50%;
+width: 90%;
+transform: translate(-50%, -50%);
+text-align: center;
+color: #eee8dc;
+z-index: 1;
+opacity: 0;
+transition: opacity 1s ease 0.8s;
+}
+.rolex-curtain.open .curtain-content {
+opacity: 1;
+}
+.rolex-crown {
+color: #b99a58;
+font-size: 35px;
+margin-bottom: 15px;
+}
+.curtain-content h2 {
+font-family: Georgia, serif;
+font-size: 65px;
+font-weight: normal;
+letter-spacing: 12px;
+color: #d7c8a6;
+}
+.gold-line {
+width: 100px;
+height: 2px;
+background: #b99a58;
+margin: 25px auto;
+}
+.curtain-content p {
+font-family: Georgia, serif;
+font-size: 25px;
+line-height: 1.8;
+letter-spacing: 1px;
+color: #eee8dc;
+}
+.curtain-close {
+margin-top: 35px;
+padding: 14px 28px;
+background: transparent;
+border: 1px solid #b99a58;
+color: #d7c8a6;
+letter-spacing: 3px;
+font-size: 10px;
+cursor: pointer;
+transition: 0.4s;
+}
+.curtain-close:hover {
+background: #b99a58;
+color: #29251e;
+}
+.curtain-x {
+position: absolute;
+top: 25px;
+right: 35px;
+z-index: 5;
+color: #d7c8a6;
+background: transparent;
+border: none;
+font-size: 40px;
+cursor: pointer;
+}
+/* =====================================
+RESPONSIVE DESIGN
+===================================== */
+@media (max-width: 768px) {
+}
+/* =====================================
+ROLEX SIGNATURE - TWO IMAGES SIDE BY SIDE
+===================================== */
+
+/* LUXURY DISCOVER BUTTON */
+
+.signature-button {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 12px;
+
+padding: 13px 25px;
+
+background-color: #b99a58;
+color: white;
+
+border: 1px solid #b99a58;
+border-radius: 8px;
+
+text-decoration: none;
+font-family: Georgia, serif;
+font-size: 11px;
+letter-spacing: 2px;
+
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+
+transition: all 0.4s ease;
+}
+
+/* HOVER EFFECT */
+
+.signature-button:hover {
+background-color: #29251e;
+color: #d7c8a6;
+border-color: #b99a58;
+
+transform: translateY(-3px);
+
+box-shadow: 0 8px 20px rgba(185, 154, 88, 0.3);
+}
+/* ARROW */
+.signature-button i {
+transition: transform 0.4s ease;
+}
+.signature-button:hover i {
+transform: translateX(5px);
+}/* ROLEX LUXURY SECTION HEADING */
+.rolex-section-heading {
+width: 100%;
+text-align: center;
+margin: 100px auto 45px;
+padding: 0 15px;
+animation: headingAppear 1.2s ease both;
+}
+.rolex-section-heading span {
+display: block;
+font-family: Georgia, serif;
+color: #b99a58;
+font-size: 13px;
+letter-spacing: 7px;
+margin-bottom: 12px;
+}
+.rolex-section-heading h2 {
+font-family: 'Cormorant Garamond', Georgia, serif;
+font-size: 37px;
+font-weight: normal;
+letter-spacing: 5px;
+color: #29251e;
+}
+.heading-line {
+width: 85px;
+height: 2px;
+background-color: #b99a58;
+margin: 22px auto 0;
+}
+@keyframes headingAppear {
+from {
+opacity: 0;
+transform: translateY(25px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+/* MOBILE */
+@media (max-width: 768px) {
+.rolex-section-heading span {
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+.rolex-section-heading h2 {
+    font-size: 23px;
+    letter-spacing: 2px;
+}
+}/* REDUCE SPACE BEFORE ROLEX TITLE */
+
+.rolex-section-heading {
+    margin-top: 20px !important;
+    margin-bottom: 40px !important;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 90vh;
+}/* REMOVE WELCOME AND EXPLORE SECTIONS */
+
+.profile,
+.menu-section {
+    display: none !important;
+}
+/* MAIN HERO IMAGE - NO BORDER */
+
+.main-image {
+border: none !important;
+border-radius: 0 !important;
+
+box-shadow: none !important;
+
+width: 86%;
+overflow: hidden;
+}
+
+.main-image img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+/* TEXT AND BUTTON AT BOTTOM OF IMAGES */
+
+.rolex-signature .signature-overlay {
+position: absolute;
+bottom: 0 !important;
+left: 0;
+width: 100%;
+padding: 45px 15px 25px;
+text-align: center;
+
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: flex-end;
+
+background: linear-gradient(
+    to top,
+    rgba(20, 18, 14, 0.90),
+    rgba(20, 18, 14, 0.35),
+    transparent
+);
+
+transform: none !important;
+}
+
+/* TITLE */
+.rolex-signature .signature-overlay span {
+margin-bottom: 8px;
+}
+
+/* HEADING */
+.rolex-signature .signature-overlay h2 {
+margin: 5px 0 15px;
+}
+
+/* BUTTON */
+.rolex-signature .signature-button {
+margin-top: 0;
+}
+
+/* REMOVE OLD HOVER MOVEMENT */
+.rolex-signature .signature-card:hover .signature-overlay {
+transform: none;
+}
+/* =================================
+ROLEX FEATURES SECTION
+================================= */
+
+.rolex-features {
+width: 100%;
+padding: 75px 8%;
+margin: 80px auto;
+background-color: #e5dac8;
+}
+
+/* HEADING */
+
+.features-heading {
+text-align: center;
+margin-bottom: 50px;
+}
+
+.features-heading span {
+display: block;
+color: #b99a58;
+font-size: 12px;
+letter-spacing: 5px;
+margin-bottom: 15px;
+}
+
+.features-heading h2 {
+color: #29251e;
+font-size: 32px;
+font-weight: normal;
+letter-spacing: 4px;
+}
+
+.features-line {
+width: 75px;
+height: 2px;
+background-color: #b99a58;
+margin: 20px auto;
+}
+
+/* CARDS CONTAINER */
+
+.features-container {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 30px;
+max-width: 1100px;
+margin: auto;
+}
+
+/* FEATURE CARD */
+
+.feature-card {
+background-color: #f8f0e4;
+padding: 40px 25px;
+min-height: 240px;
+text-align: center;
+border: 1px solid #d1b77f;
+border-radius: 18px;
+
+box-shadow: 0 8px 20px rgba(41,37,30,0.10);
+
+transition: all 0.4s ease;
+}
+
+/* ICON */
+
+.feature-icon {
+width: 65px;
+height: 65px;
+margin: 0 auto 20px;
+
+display: flex;
+align-items: center;
+justify-content: center;
+
+background-color: #eee2cf;
+color: #b99a58;
+
+border-radius: 50%;
+font-size: 27px;
+
+transition: 0.4s ease;
+}
+
+/* TITLE */
+
+.feature-card h3 {
+color: #29251e;
+font-size: 20px;
+margin-bottom: 15px;
+font-weight: normal;
+}
+
+/* DESCRIPTION */
+
+.feature-card p {
+color: #716657;
+font-size: 13px;
+line-height: 1.9;
+}
+
+/* HOVER */
+
+.feature-card:hover {
+transform: translateY(-10px);
+background-color: #29251e;
+border-color: #b99a58;
+}
+
+.feature-card:hover h3 {
+color: #d7c8a6;
+}
+
+.feature-card:hover p {
+color: #eee8dc;
+}
+
+.feature-card:hover .feature-icon {
+background-color: #b99a58;
+color: white;
+transform: rotate(10deg);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+.rolex-features {
+    padding: 55px 5%;
+    margin: 50px auto;
+}
+
+.features-heading h2 {
+    font-size: 23px;
+    letter-spacing: 2px;
+}
+
+.features-container {
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.feature-card {
+    min-height: 210px;
+    padding: 30px 20px;
+}
+}
+/* =====================================
+ROLEX WATCH GALLERY
+===================================== */
+
+.watch-gallery {
+width: 86%;
+margin: 75px auto 100px;
+color: #29251e;
+}
+
+/* MAIN TITLE */
+
+.gallery-title {
+text-align: center;
+margin-bottom: 35px;
+}
+
+.gallery-title span {
+color: #b99a58;
+font-size: 12px;
+letter-spacing: 5px;
+}
+
+.gallery-title h2 {
+font-size: 30px;
+font-weight: normal;
+letter-spacing: 4px;
+margin-top: 13px;
+}
+
+.gallery-line {
+width: 75px;
+height: 2px;
+background: #b99a58;
+margin: 20px auto;
+}
+
+/* HIDE RADIO BUTTONS */
+
+.watch-gallery input[type="radio"] {
+display: none;
+}
+
+/* TWO COLLECTION HEADINGS */
+
+.gallery-tabs {
+display: flex;
+justify-content: center;
+width: 100%;
+border-bottom: 1px solid #c9b68e;
+margin-bottom: 40px;
+}
+
+.gallery-tab,
+.gallery-tabs label {
+width: 50%;
+text-align: center;
+padding: 23px 10px;
+color: #776e60;
+font-family: Georgia, serif;
+font-size: 15px;
+letter-spacing: 3px;
+cursor: pointer;
+transition: 0.4s;
+position: relative;
+}
+
+.gallery-tabs label:hover {
+color: #b99a58;
+}
+
+/* ACTIVE MEN TAB */
+
+#men-tab:checked ~ .gallery-tabs label[for="men-tab"] {
+color: #b99a58;
+}
+
+#men-tab:checked ~ .gallery-tabs label[for="men-tab"]::after {
+content: "";
+position: absolute;
+bottom: -1px;
+left: 20%;
+width: 60%;
+height: 3px;
+background: #b99a58;
+}
+
+/* ACTIVE WOMEN TAB */
+
+#women-tab:checked ~ .gallery-tabs label[for="women-tab"] {
+color: #b99a58;
+}
+
+#women-tab:checked ~ .gallery-tabs label[for="women-tab"]::after {
+content: "";
+position: absolute;
+bottom: -1px;
+left: 20%;
+width: 60%;
+height: 3px;
+background: #b99a58;
+}
+/* PRICE AND QUALITY CIRCLE */
+.watch-circle {
+position: absolute;
+top: 50%;
+left: 50%;
+width: 155px;
+height: 155px;
+border: 2px solid #d7b66d;
+border-radius: 50%;
+background: rgba(41,37,30,0.90);
+color: #eee8dc;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+transform: translate(-50%,-40%) scale(0.6);
+opacity: 0;
+transition: 0.5s;
+z-index: 2;
+box-shadow: 0 0 0 6px rgba(185,154,88,0.2);
+}
+.watch-card:hover .watch-circle {
+opacity: 1;
+transform: translate(-50%,-50%) scale(1);
+}
+.watch-circle span {
+font-size: 9px;
+letter-spacing: 3px;
+color: #d7c8a6;
+}
+
+.watch-circle strong {
+font-size: 20px;
+color: #e3c17a;
+margin: 5px 0;
+}
+
+.watch-circle b {
+color: #d7b66d;
+font-size: 13px;
+letter-spacing: 2px;
+}
+
+.watch-circle small {
+color: #d7c8a6;
+font-size: 8px;
+letter-spacing: 2px;
+margin-top: 5px;
+}
+
+/* SHOPPING BAG ICON */
+
+.watch-cart {
+position: absolute;
+bottom: 13px;
+right: 13px;
+width: 43px;
+height: 43px;
+border-radius: 50%;
+border: 1px solid #b99a58;
+background: #eee8dc;
+color: #29251e;
+display: flex;
+align-items: center;
+justify-content: center;
+text-decoration: none;
+cursor: pointer;
+font-size: 16px;
+z-index: 3;
+transition: 0.4s;
+}
+
+.watch-cart:hover {
+background: #b99a58;
+color: white;
+transform: scale(1.12);
+}
+
+/* WATCH NAME */
+
+.watch-card h3 {
+font-size: 13px;
+font-weight: normal;
+letter-spacing: 2px;
+margin-top: 18px;
+}
+
+.watch-card p {
+font-size: 10px;
+letter-spacing: 3px;
+color: #a3874e;
+margin: 9px 0 12px;
+}
+
+/* FOOTER */
+
+.gallery-footer {
+text-align: center;
+color: #b99a58;
+letter-spacing: 4px;
+font-size: 11px;
+margin-top: 45px;
+}
+
+/* MOBILE DESIGN */
+
+@media(max-width:768px) {
+
+.watch-gallery {
+    width: 94%;
+    margin: 55px auto;
+}
+
+.gallery-title h2 {
+    font-size: 21px;
+    letter-spacing: 2px;
+}
+
+.gallery-title span {
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.gallery-tabs label {
+    font-size: 10px;
+    letter-spacing: 1px;
+    padding: 20px 5px;
+}
+
+.watch-grid {
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 15px 10px;
+}
+
+.watch-card {
+    padding: 6px;
+}
+
+.watch-photo {
+    height: 190px;
+}
+
+.watch-circle {
+    width: 110px;
+    height: 110px;
+    opacity: 1;
+    transform: translate(-50%,-50%) scale(0.85);
+}
+
+.watch-circle strong {
+    font-size: 15px;
+}
+
+.watch-circle span {
+    font-size: 7px;
+}
+
+.watch-circle b {
+    font-size: 10px;
+}
+
+.watch-cart {
+    width: 33px;
+    height: 33px;
+    font-size: 12px;
+    bottom: 7px;
+    right: 7px;
+}
+
+.watch-card h3 {
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.watch-card p {
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.gallery-footer {
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+}
+
+/* SHOW DETAILS ON TOUCH SCREENS */
+
+@media (hover: none) {
+.watch-circle {
+opacity: 1;
+transform: translate(-50%,-50%) scale(0.85);
+}
+}
+/* CENTERED SMALL WATCH GALLERY */
+
+.watch-gallery {
+width: 70% !important;
+max-width: 850px;
+margin: 60px auto 90px;
+}
+
+/* THREE COLUMNS */
+
+.watch-grid {
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+}
+
+/* SMALLER CARDS */
+
+.watch-card {
+width: 100%;
+padding: 6px;
+}
+
+/* SMALLER IMAGES */
+
+.watch-photo {
+height: 220px;
+width: 100%;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+.watch-gallery {
+width: 88% !important;
+}
+
+.watch-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.watch-photo {
+    height: 170px;
+}
+}
+/* =================================
+ROLEX WATCH GALLERY - FINAL SIZE
+================================= */
+.watch-gallery {
+width: 100%;
+max-width: 1150px;
+margin: 70px auto;
+padding: 0 45px;
+box-sizing: border-box;
+}
+/* Gallery Title */
+.gallery-title {
+text-align: center;
+margin-bottom: 35px;
+}
+.gallery-title h2 {
+font-size: 27px;
+letter-spacing: 3px;
+}
+/* MEN & WOMEN TABS */
+.gallery-tabs {
+width: 100%;
+max-width: 600px;
+margin: 0 auto 35px;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 100px;
+text-align: center;
+}
+.gallery-tabs label {
+font-size: 13px;
+letter-spacing: 3px;
+cursor: pointer;
+white-space: nowrap;
+}
+/* WATCH GRID */
+.watch-grid {
+width: 100%;
+max-width: 950px;
+margin: 0 auto;
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 25px;
+box-sizing: border-box;
+}
+/* WATCH CARD */
+.watch-card {
+width: 100%;
+min-width: 0;
+max-width: 100%;
+overflow: hidden;
+box-sizing: border-box;
+}
+/* WATCH IMAGE */
+.watch-photo {
+width: 100%;
+height: 210px;
+position: relative;
+overflow: hidden;
+box-sizing: border-box;
+}
+.watch-photo img {
+display: block;
+width: 100%;
+height: 100%;
+object-fit: cover;
+max-width: 100%;
+}
+/* WATCH INFORMATION */
+.watch-card h3 {
+font-size: 13px;
+margin-top: 13px;
+text-align: center;
+letter-spacing: 2px;
+}
+.watch-card p {
+font-size: 10px;
+text-align: center;
+letter-spacing: 2px;
+}
+/* PRICE CIRCLE */
+.watch-circle {
+width: 125px;
+height: 125px;
+border-radius: 50%;
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%) scale(0);
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+transition: 0.4s ease;
+}
+.watch-photo:hover .watch-circle {
+transform: translate(-50%, -50%) scale(1);
+}
+/* SHOPPING BAG */
+.watch-cart {
+position: absolute;
+bottom: 12px;
+right: 12px;
+width: 38px;
+height: 38px;
+border-radius: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+/* FOOTER */
+.gallery-footer {
+text-align: center;
+margin-top: 45px;
+letter-spacing: 3px;
+font-size: 11px;
+}
+/* RESPONSIVE */
+@media (max-width: 768px) {
+.watch-gallery {
+    padding: 0 20px;
+}
+.watch-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+.watch-photo {
+    height: 180px;
+}
+.gallery-tabs {
+    gap: 35px;
+}
+}
+@media (max-width: 480px) {
+.watch-gallery {
+    padding: 0 15px;
+}
+.watch-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+.watch-photo {
+    height: 145px;
+}
+.gallery-tabs {
+    gap: 20px;
+}
+.gallery-tabs label {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+}
+/* =================================
+   SHOW ONE COLLECTION AT A TIME
+================================= */
+/* Hide both collections by default */
+.watch-grid {
+    display: none !important;
+}
+/* Show men's collection */
+#men-tab:checked ~ .men-gallery {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 950px;
+    width: 100%;
+    margin: 0 auto;
+    gap: 25px;
+}
+/* Show women's collection */
+#women-tab:checked ~ .women-gallery {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 950px;
+    width: 100%;
+    margin: 0 auto;
+    gap: 25px;
+}
+/* Active tab */
+.gallery-tabs label {
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+#men-tab:checked ~ .gallery-tabs label[for="men-tab"],
+#women-tab:checked ~ .gallery-tabs label[for="women-tab"] {
+    color: #b99a58;
+    border-bottom: 2px solid #b99a58;
+    padding-bottom: 8px;
+}
+/* Mobile */
+@media (max-width: 768px) {
+    #men-tab:checked ~ .men-gallery,
+    #women-tab:checked ~ .women-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+}
+#men-tab,
+#women-tab {
+    display: none !important;
+}
+/* ROLEX MOMENTS */
+
+.rolex-moments {
+background: #eee8dc;
+padding: 80px 20px;
+text-align: center;
+overflow: hidden;
+}
+
+.moments-heading span {
+color: #b99a58;
+font-size: 11px;
+letter-spacing: 5px;
+}
+
+.moments-heading h2 {
+color: #29251e;
+font-family: Georgia, serif;
+font-size: 36px;
+font-weight: normal;
+margin: 16px 0;
+}
+
+.moments-heading p {
+color: #817666;
+font-size: 13px;
+}
+
+.heading-line {
+width: 55px;
+height: 1px;
+background: #b99a58;
+margin: 24px auto 40px;
+}
+
+/* VIDEO FRAME */
+
+.rolex-video-frame {
+max-width: 950px;
+width: 90%;
+margin: 0 auto 45px;
+}
+
+.video-gold-border {
+padding: 8px;
+border: 1px solid #b99a58;
+border-radius: 25px;
+background: #d7c8a6;
+box-shadow: 0 18px 45px rgba(41,37,30,.18);
+overflow: hidden;
+}
+
+.video-gold-border video {
+display: block;
+width: 100%;
+aspect-ratio: 16 / 9;
+object-fit: cover;
+border-radius: 19px;
+background: #29251e;
+}
+
+.video-caption {
+margin-top: 22px;
+color: #29251e;
+}
+
+.video-caption span {
+font-family: Georgia, serif;
+font-size: 19px;
+letter-spacing: 7px;
+}
+
+.video-caption p {
+color: #b99a58;
+font-size: 10px;
+letter-spacing: 4px;
+margin-top: 8px;
+}
+
+/* FOOTER */
+
+.moments-footer {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 18px;
+color: #817666;
+font-size: 10px;
+letter-spacing: 3px;
+}
+
+.footer-line {
+width: 40px;
+height: 1px;
+background: #b99a58;
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+
+.moments-heading h2 {
+    font-size: 25px;
+}
+
+.rolex-video-frame {
+    width: 100%;
+}
+
+.video-gold-border {
+    padding: 5px;
+    border-radius: 17px;
+}
+
+.video-gold-border video {
+    border-radius: 12px;
+}
+
+.moments-footer {
+    font-size: 8px;
+    gap: 8px;
+    letter-spacing: 1px;
+}
+}/* ROLEX CLOUD */
+
+.rolex-cloud-section {
+background: #eee8dc;
+padding: 45px 20px 80px;
+width: 100%;
+display: block;
+overflow: hidden;
+box-sizing: border-box;
+}
+
+.cloud-banner {
+position: relative;
+width: 90%;
+max-width: 950px;
+height: 390px;
+
+margin-left: auto !important;
+margin-right: auto !important;
+
+display: flex;
+align-items: center;
+justify-content: center;
+
+animation: cloudFloat 4s ease-in-out infinite;
+}
+
+/* CLOUD SHAPE */
+
+.cloud-shape {
+position: absolute;
+width: 100%;
+height: 75%;
+background: #faf8f2;
+border: 2px solid #b99a58;
+border-radius: 100px;
+box-shadow:
+0 15px 35px rgba(41,37,30,.12),
+inset 0 5px 15px rgba(255,255,255,.9);
+z-index: 1;
+}
+
+/* CLOUD PUFFS */
+
+.cloud-shape::before {
+content: "";
+position: absolute;
+width: 42%;
+height: 85%;
+background: #faf8f2;
+border: 2px solid #b99a58;
+border-bottom: none;
+border-radius: 50%;
+top: -35%;
+left: 12%;
+z-index: -1;
+}
+
+.cloud-shape::after {
+content: "";
+position: absolute;
+width: 48%;
+height: 95%;
+background: #faf8f2;
+border: 2px solid #b99a58;
+border-bottom: none;
+border-radius: 50%;
+top: -42%;
+right: 10%;
+z-index: -1;
+}
+
+/* CLOUD TEXT */
+
+.cloud-content {
+position: relative;
+z-index: 3;
+width: 80%;
+text-align: center;
+padding: 20px;
+}
+
+.cloud-small-title {
+display: block;
+color: #b99a58;
+font-size: 11px;
+letter-spacing: 5px;
+margin-bottom: 18px;
+animation: textReveal 1s ease both;
+}
+.cloud-content h2 {
+color: #29251e;
+font-family: Georgia, serif;
+font-size: clamp(28px, 4vw, 43px);
+font-weight: normal;
+line-height: 1.3;
+animation: textReveal 1.3s ease both;
+}
+.cloud-content h2 span {
+color: #b99a58;
+font-style: italic;
+}
+.cloud-content p {
+color: #817666;
+font-size: 14px;
+margin: 17px 0 25px;
+animation: textReveal 1.6s ease both;
+}
+.cloud-button {
+display: inline-block;
+padding: 14px 30px;
+border: 1px solid #b99a58;
+border-radius: 30px;
+text-decoration: none;
+color: #29251e;
+font-size: 10px;
+letter-spacing: 2px;
+transition: .4s ease;
+animation: textReveal 2s ease both;
+}
+.cloud-button:hover {
+background: #b99a58;
+color: white;
+transform: translateY(-5px);
+box-shadow: 0 8px 20px rgba(185,154,88,.25);
+}
+/* ANIMATIONS */
+@keyframes cloudFloat {
+0%, 100% {
+transform: translateY(0);
+}
+50% {
+    transform: translateY(-12px);
+}
+}
+@keyframes textReveal {
+from {
+opacity: 0;
+transform: translateY(25px);
+}
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
+/* MOBILE */
+@media(max-width:600px) {
+/* PERFECT CLOUD CENTER */
+.rolex-cloud-section {
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    justify-items: center !important;
+    align-items: center !important;
+    padding: 50px 0 !important;
+    box-sizing: border-box !important;
+}
+.cloud-banner {
+    position: relative !important;
+    width: 90% !important;
+    max-width: 950px !important;
+    margin: 0 auto !important;
+    left: 0 !important;
+    right: 0 !important;
+    box-sizing: border-box !important;
+    translate: 0 0;
+    animation: cloudFloatCenter 4s ease-in-out infinite !important;
+}
+@keyframes cloudFloatCenter {
+    0%, 100% {
+        translate: 0 0;
+    }
+    50% {
+        translate: 0 -10px;
+    }
+}
+.cloud-shape {
+    height: 72%;
+    border-radius: 65px;
+}
+.cloud-content {
+    width: 88%;
+    padding: 10px;
+}
+.cloud-small-title {
+    font-size: 8px;
+    letter-spacing: 3px;
+}
+.cloud-content h2 {
+    font-size: 25px;
+}
+.cloud-content p {
+    font-size: 11px;
+    line-height: 1.6;
+}
+.cloud-button {
+    padding: 12px 18px;
+    font-size: 8px;
+}
+}
+/* SOCIAL MEDIA HOVER EFFECT */
+.footer-social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 30px 0 45px;
+}
+.footer-social a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #eee8dc;
+    text-decoration: none;
+    border: 1px solid rgba(185,154,88,.4);
+    padding: 13px 22px;
+    border-radius: 35px;
+    transition: all .35s ease;
+}
+.footer-social a i {
+    color: #b99a58;
+    font-size: 20px;
+    transition: all .35s ease;
+}
+.footer-social a:hover {
+    background: #b99a58;
+    color: #29251e;
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(185,154,88,.25);
+}
+.footer-social a:hover i {
+    color: #29251e;
+    transform: scale(1.2) rotate(8deg);
+}
+.footer-ending {
+    color: #b99a58;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-top: 40px;
+    padding-bottom: 25px;
+}
+.footer-more a {
+    transition: .3s ease;
+}
+.footer-more a:hover {
+    color: #b99a58;
+    letter-spacing: 1px;
+}/* OFFERS SECTION HEADING */
+.offers-heading {
+text-align: center;
+padding: 85px 20px 45px;
+background: #eee8dc;
+}
+.offers-heading span {
+display: block;
+color: #b99a58;
+font-size: 12px;
+letter-spacing: 5px;
+margin-bottom: 15px;
+}
+.offers-heading h2 {
+color: #29251e;
+font-family: Georgia, serif;
+font-size: 34px;
+font-weight: normal;
+letter-spacing: 6px;
+margin: 0;
+}
+.offers-line {
+width: 85px;
+height: 2px;
+background: #b99a58;
+margin: 22px auto 0;
+}
+@media (max-width: 600px) {
+.offers-heading {
+padding: 65px 15px 35px;
+}
+.offers-heading h2 {
+    font-size: 23px;
+    letter-spacing: 3px;
+}
+}/* FIXED NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+/* PROFILE BUTTON */
+.nav-icons button {
+    background: none;
+    border: none;
+    color: inherit;
+    font-size: inherit;
+    cursor: pointer;
+    padding: 0;
+}
+/* BOOKING WINDOW */
+.booking-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(0,0,0,.45);
+    backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+.booking-overlay.active {
+    display: flex;
+}
+.booking-box {
+    position: relative;
+    background: #eee8dc;
+    border: 1px solid #b99a58;
+    border-radius: 16px;
+    padding: 30px;
+    width: 100%;
+    max-width: 440px;
+    max-height: 90vh;
+    overflow-y: auto;
+    text-align: center;
+    color: #29251e;
+}
+.booking-box h2 {
+    letter-spacing: 4px;
+    margin-bottom: 8px;
+}
+.booking-box > p {
+    color: #b99a58;
+    margin-bottom: 22px;
+}
+.close-booking {
+    position: absolute;
+    top: 8px;
+    right: 15px;
+    border: 0;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #29251e;
+}
+.booking-box input,
+.booking-box select {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #c5b58f;
+    border-radius: 7px;
+    background: #faf8f2;
+    box-sizing: border-box;
+}
+#bookingSubmit {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #b99a58;
+    border-radius: 25px;
+    background: #29251e;
+    color: #eee8dc;
+    cursor: pointer;
+    letter-spacing: 2px;
+}
+#bookingSubmit:hover {
+    background: #b99a58;
+    color: #29251e;
+}
+.booking-list-title {
+    margin: 25px 0 12px;
+    letter-spacing: 2px;
+}
+.booking-record {
+    background: #faf8f2;
+    border-left: 3px solid #b99a58;
+    padding: 12px;
+    margin: 10px 0;
+    text-align: left;
+    border-radius: 6px;
+}
+.booking-record p {
+    margin: 5px 0;
+    font-size: 13px;
+}
+.booking-record button {
+    padding: 7px 13px;
+    margin: 8px 7px 0 0;
+    border: 0;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.edit-booking {
+    background: #b99a58;
+    color: #29251e;
+}
+.delete-booking {
+    background: #29251e;
+    color: white;
+}
+@media (max-width: 500px) {
+    .booking-box {
+        padding: 25px 18px;
+    }
+}/* ROLEX MOVING WATCH GALLERY */
+.watch-marquee {
+    background: #eee8dc;
+    padding: 65px 0;
+    overflow: hidden;
+}
+.marquee-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.marquee-heading span {
+    color: #b99a58;
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+.marquee-heading h2 {
+    color: #29251e;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    letter-spacing: 5px;
+    font-weight: normal;
+    margin-top: 12px;
+}
+.marquee-track {
+    width: 100%;
+    overflow: hidden;
+}
+.marquee-images {
+    display: flex;
+    width: max-content;
+    gap: 22px;
+    animation: rolexMove 35s linear infinite;
+}
+.marquee-images img {
+    width: 230px;
+    height: 290px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid #b99a58;
+    transition: transform .4s ease;
+}
+.marquee-images img:hover {
+    transform: scale(1.06);
+}
+.marquee-track:hover .marquee-images {
+    animation-play-state: paused;
+}
+@keyframes rolexMove {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+@media (max-width: 600px) {
+
+    .marquee-images img {
+        width: 165px;
+        height: 220px;
+    }
+    .marquee-heading h2 {
+        font-size: 21px;
+        letter-spacing: 3px;
+    }
+}
